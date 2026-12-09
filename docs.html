@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Docs | AIRS Official</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="cityCanvas"></canvas>
+
+  <header class="topbar">
+    <div class="auth-area" id="authArea">
+      <a href="index.html" class="btn btn-outline">← Home</a>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <aside class="nav-drawer" id="navDrawer">
+    <div class="drawer-header">
+      <span class="brand-tag">AIRS OFFICIAL</span>
+      <button class="close-drawer" id="closeDrawer">&times;</button>
+    </div>
+    <nav class="drawer-groups">
+      <div class="menu-group">
+        <h4>Codes</h4>
+        <a href="https://airs-official.github.io/Airs/" target="_blank" rel="noopener noreferrer">Airs Coding Language ↗</a>
+      </div>
+      <div class="menu-group">
+        <h4>Docs</h4>
+        <a href="docs.html" class="active-link">Documentation &amp; Guides</a>
+      </div>
+      <div class="menu-group">
+        <h4>About Us</h4>
+        <a href="about.html">Company Overview</a>
+      </div>
+      <div class="menu-group">
+        <h4>Account and Security</h4>
+        <a href="account.html">Profile &amp; Security Settings</a>
+      </div>
+    </nav>
+  </aside>
+  <div class="backdrop" id="backdrop"></div>
+
+  <main class="hero-container">
+    <div class="glass-card hero-card">
+      <div class="badge">● DOCUMENTATION HUB</div>
+      <h1>AIRS Official <span class="red-glow">Docs</span></h1>
+      <p class="company-desc">
+        Everything you need to build, compile, and distribute games using our tools.
+      </p>
+
+      <div class="feature-grid">
+        <div class="feature-item">
+          <h3>1. AIRS Language Reference</h3>
+          <p>Learn core I/O commands (<code>write</code>, <code>ask</code>), variables, and game loops.</p>
+          <br />
+          <a href="https://airs-official.github.io/Airs/" class="btn btn-primary">Open AIRS Portal</a>
+        </div>
+        <div class="feature-item">
+          <h3>2. AIGA Compiler CLI</h3>
+          <p>Compile <code>.airs</code> source files into standalone Windows executables with custom icons and MaxWin protection.</p>
+        </div>
+        <div class="feature-item">
+          <h3>3. Distribution &amp; Packaging</h3>
+          <p>Ship single-file <code>Game.exe</code> builds with zero external runtime dependencies.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
