@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AIRS Official | Coding & Game Development</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 2D Skyscraper City & Red Lightning Background -->
+  <canvas id="cityCanvas"></canvas>
+
+  <!-- Top Navigation Bar -->
+  <header class="topbar">
+    <!-- Top Left: Auth Buttons / User Badge -->
+    <div class="auth-area" id="authArea">
+      <button class="btn btn-outline" id="openLoginBtn">Login</button>
+      <button class="btn btn-primary" id="openRegisterBtn">Register</button>
+    </div>
+
+    <!-- Top Right: 3-Line Menu Button -->
+    <button class="menu-toggle" id="menuToggle" aria-label="Open Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Slide-out Navigation Drawer -->
+  <aside class="nav-drawer" id="navDrawer">
+    <div class="drawer-header">
+      <span class="brand-tag">AIRS OFFICIAL</span>
+      <button class="close-drawer" id="closeDrawer">&times;</button>
+    </div>
+
+    <nav class="drawer-groups">
+      <!-- Group 1: Codes -->
+      <div class="menu-group">
+        <h4>Codes</h4>
+        <a href="https://airs-official.github.io/Airs/" target="_blank" rel="noopener noreferrer">
+          Airs Coding Language ↗
+        </a>
+      </div>
+
+      <!-- Group 2: Docs -->
+      <div class="menu-group">
+        <h4>Docs</h4>
+        <a href="docs.html">Documentation &amp; Guides</a>
+      </div>
+
+      <!-- Group 3: About Us -->
+      <div class="menu-group">
+        <h4>About Us</h4>
+        <a href="about.html">Company Overview</a>
+      </div>
+
+      <!-- Group 4: Account and Security -->
+      <div class="menu-group">
+        <h4>Account and Security</h4>
+        <a href="account.html">Profile &amp; Security Settings</a>
+      </div>
+    </nav>
+  </aside>
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- Main Foreground Hero Content -->
+  <main class="hero-container">
+    <div class="glass-card hero-card">
+      <div class="badge">● SYSTEM ONLINE // AIRS OFFICIAL</div>
+      <h1>Building the Future of <span class="red-glow">Coding &amp; Game Development</span></h1>
+      <p class="company-desc">
+        <strong>AIRS Official</strong> is an independent software engineering and game development studio dedicated to crafting fast, accessible developer tools, programming languages, and interactive gaming experiences. From standalone compilers like <strong>AIGA</strong> to the lightweight <strong>AIRS Language</strong>, we empower creators to turn ideas into playable reality without bloated setups.
+      </p>
+
+      <div class="hero-actions">
+        <a href="https://airs-official.github.io/Airs/" class="btn btn-primary btn-lg">
+          Explore Airs Coding Language
+        </a>
+        <a href="docs.html" class="btn btn-outline btn-lg">
+          Read Docs
+        </a>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature-item">
+          <h3>⚡ Language Engineering</h3>
+          <p>Clean syntax and zero-bloat compilers built for speed and simplicity.</p>
+        </div>
+        <div class="feature-item">
+          <h3>🎮 Game Development</h3>
+          <p>Tools and engines designed to compile directly into single-file executables.</p>
+        </div>
+        <div class="feature-item">
+          <h3>🛡️ Developer First</h3>
+          <p>Lightweight workflows made for beginners and indie game makers alike.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Login / Register Modal -->
+  <div class="modal-overlay" id="authModal">
+    <div class="glass-card modal-box">
+      <button class="close-modal" id="closeModal">&times;</button>
+      <div class="modal-tabs">
+        <button class="tab-btn active" id="tabLogin">Login</button>
+        <button class="tab-btn" id="tabRegister">Register</button>
+      </div>
+
+      <!-- Login Form -->
+      <form id="loginForm" class="auth-form">
+        <h2>Welcome Back</h2>
+        <p class="form-sub">Sign in to your AIRS Official account</p>
+        <label>Username or Email</label>
+        <input type="text" id="loginUser" required placeholder="Enter username" />
+        <label>Password</label>
+        <input type="password" id="loginPass" required placeholder="••••••••" />
+        <p class="form-error" id="loginError"></p>
+        <button type="submit" class="btn btn-primary full-width">Login</button>
+      </form>
+
+      <!-- Register Form -->
+      <form id="registerForm" class="auth-form hidden">
+        <h2>Create Account</h2>
+        <p class="form-sub">Join the AIRS Official developer network</p>
+        <label>Username</label>
+        <input type="text" id="regUser" required placeholder="Choose a handle" />
+        <label>Email</label>
+        <input type="email" id="regEmail" required placeholder="you@example.com" />
+        <label>Password</label>
+        <input type="password" id="regPass" required minlength="4" placeholder="Create password" />
+        <p class="form-error" id="regError"></p>
+        <button type="submit" class="btn btn-primary full-width">Create Account</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
